@@ -3,6 +3,25 @@
 // -------------------------------------------------------------------------
 export const backendProjects = [
   {
+    id: "orrs-rehab-system",
+    title: "ORRS — AI Rehabilitation System",
+    role: "Java application development",
+    emoji: "🩺",
+    tintA: "#E9EDFB",
+    tintB: "#F3EAF6",
+    thumb: "/images/orrs.jpg",
+    summary:
+      "A Java-based system exploring AI-assisted rehabilitation workflows — applying intelligent systems thinking to a real healthcare use case, from patient intake to progress tracking.",
+    highlights: [
+      "Core domain modeling in Java for patients, exercises, and recovery plans",
+      "Rule-based logic layer as groundwork for an AI-assisted recommendation feature",
+      "Structured for a future Spring Boot + database migration",
+    ],
+    tags: ["Java", "Healthcare", "OOP Design"],
+    github: "https://github.com/MrKamrul",
+    featured: true,
+  },
+  {
     id: "springboot-ml-pipeline",
     title: "Spring Boot ↔ Python ML pipeline",
     role: "Backend architecture & integration",
@@ -19,25 +38,6 @@ export const backendProjects = [
       "Sub-200ms round trip from client request to scored response",
     ],
     tags: ["Java", "Spring Boot", "Spring Security", "REST API", "Python", "JSON"],
-    github: "https://github.com/MrKamrul",
-    featured: true,
-  },
-  {
-    id: "orrs-rehab-system",
-    title: "ORRS — AI Rehabilitation System",
-    role: "Java application development",
-    emoji: "🩺",
-    tintA: "#E9EDFB",
-    tintB: "#F3EAF6",
-    thumb: "/images/orrs.jpg",
-    summary:
-      "A Java-based system exploring AI-assisted rehabilitation workflows — applying intelligent systems thinking to a real healthcare use case, from patient intake to progress tracking.",
-    highlights: [
-      "Core domain modeling in Java for patients, exercises, and recovery plans",
-      "Rule-based logic layer as groundwork for an AI-assisted recommendation feature",
-      "Structured for a future Spring Boot + database migration",
-    ],
-    tags: ["Java", "Healthcare", "OOP Design"],
     github: "https://github.com/MrKamrul",
     featured: true,
   },
@@ -116,6 +116,31 @@ export const backendCourseTags = [
 // WORDPRESS & WEB DEVELOPMENT — client work through Road Coderr
 // -------------------------------------------------------------------------
 export const wordpressProjects = [
+    {
+  id: "paddleboardqc",
+  title: "PaddleboardQC",
+  role: "Custom WordPress Development",
+  emoji: "🏄",
+  tintA: "#E7F8FF",
+  tintB: "#F0FDFF",
+  thumb: "/images/paddleboardqc.jpg",
+  summary:
+    "Designed and developed a feature-rich paddleboarding platform featuring interactive maps, custom post types, advanced filtering, route submissions, and a fully responsive user experience tailored for outdoor enthusiasts across Quebec.",
+  highlights: [
+    "Interactive Leaflet maps with markers for spots, rentals, and shops",
+    "Advanced Custom Fields architecture with dynamic Elementor templates",
+    "Custom REST API, AJAX functionality, and optimized performance for large datasets",
+  ],
+  tags: [
+    "WordPress",
+    "Elementor",
+    "ACF",
+    "Leaflet",
+    "REST API",
+    "Custom Development"
+  ],
+  featured: true,
+},
   {
     id: "pro88-construction",
     title: "Pro88 Construction",
@@ -132,24 +157,6 @@ export const wordpressProjects = [
       "Brand-consistent visual system across every page template",
     ],
     tags: ["WordPress", "SEO", "Branding"],
-    featured: true,
-  },
-  {
-    id: "paddleboardqc",
-    title: "PaddleboardQC",
-    role: "Custom development & data",
-    emoji: "🌊",
-    tintA: "#E6F2F6",
-    tintB: "#E6F6EE",
-    thumb: "/images/paddleboardqc.jpg",
-    summary:
-      "A complete paddleboard spot directory with dynamic data management, custom PHP integrations, Google Maps enhancements, and automated geolocation tooling.",
-    highlights: [
-      "Custom PHP functions for filtering and displaying spot directory data",
-      "Google Maps API integration with geolocation-aware results",
-      "Structured content model for easy client-side updates",
-    ],
-    tags: ["PHP", "WordPress", "Maps API", "SEO"],
     featured: true,
   },
   {
@@ -186,6 +193,81 @@ export const wordpressProjects = [
     tags: ["SEO", "Content", "WordPress"],
     featured: false,
   },
+  {
+  id: "bouffetout-traiteur",
+  title: "Bouffetout Traiteur",
+  role: "Custom WooCommerce Development",
+  emoji: "🍽️",
+  tintA: "#FFF7EC",
+  tintB: "#FBEFE8",
+  thumb: "/images/bouffetout-traiteur.jpg",
+  summary:
+    "Developed and enhanced a premium catering website with custom WooCommerce functionality, dynamic buffet pricing, advanced product customization, and an optimized ordering experience tailored for large event catering.",
+  highlights: [
+    "Built custom WooCommerce pricing logic for buffet packages based on guest count and menu selections",
+    "Implemented advanced product fields, conditional options, delivery scheduling, and custom checkout workflow",
+    "Optimized website performance, improved user experience, and customized WordPress functionality to match business requirements",
+  ],
+  tags: [
+    "WordPress",
+    "WooCommerce",
+    "Custom Development",
+    "PHP",
+    "JavaScript",
+    "Elementor",
+  ],
+  featured: true,
+},
+{
+  id: "viandes-leblanc",
+  title: "Viandes LeBlanc",
+  role: "WooCommerce Development & Website Optimization",
+  emoji: "🥩",
+  tintA: "#F8F3F1",
+  tintB: "#FDEDEA",
+  thumb: "/images/viandes-leblanc.jpg",
+  summary:
+    "Customized and optimized a premium online butcher shop with tailored WooCommerce functionality, improved shopping experience, performance enhancements, and a responsive design that showcases high-quality products while streamlining the customer purchasing journey.",
+  highlights: [
+    "Customized WooCommerce product pages, checkout flow, and store functionality to meet specific business requirements",
+    "Enhanced website performance, responsiveness, and overall user experience across desktop and mobile devices",
+    "Implemented WordPress customizations, plugin integrations, and ongoing maintenance to ensure a fast, reliable, and scalable eCommerce platform",
+  ],
+  tags: [
+    "WordPress",
+    "WooCommerce",
+    "PHP",
+    "Custom Development",
+    "Performance Optimization",
+    "Elementor",
+  ],
+  featured: true,
+},
+{
+  id: "solarium-hautes-laurentides",
+  title: "Solarium Hautes-Laurentides",
+  role: "WordPress Website Redesign & Custom Development",
+  emoji: "🏡",
+  tintA: "#F5F9F6",
+  tintB: "#EEF7F3",
+  thumb: "/images/solarium-hautes-laurentides.jpg",
+  summary:
+    "Designed and developed a modern WordPress website for a premium solarium and outdoor living company, creating a professional online presence with custom service pages, conversion-focused layouts, and a seamless user experience that reflects the brand's craftsmanship and expertise.",
+  highlights: [
+    "Built responsive WordPress pages with custom layouts to showcase solariums, patio covers, and outdoor living solutions",
+    "Optimized site performance, navigation, and mobile experience to improve usability and customer engagement",
+    "Implemented SEO-friendly page structure, contact forms, and business-focused content presentation to increase lead generation",
+  ],
+  tags: [
+    "WordPress",
+    "Elementor",
+    "Custom Development",
+    "Responsive Design",
+    "SEO",
+    "Performance Optimization",
+  ],
+  featured: true,
+},
 ];
 
 export const wordpressCoreTags = [
